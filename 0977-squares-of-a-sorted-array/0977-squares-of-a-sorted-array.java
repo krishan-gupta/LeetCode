@@ -17,19 +17,7 @@ class Solution {
 
         int[] res = new int[n];
 
-        //Case 1
-        if(lneg == 0){
-            for(int i=0 ; i<lpos ; i++){
-                res[i]= pos.get(i)*pos.get(i);
-            }
-        }
         
-        //Case 2
-        if(lpos == 0){
-            for(int i=0 ; i<lneg ; i++){
-                res[n-i-1]= neg.get(i)*neg.get(i);
-            }
-        }
 
         //Case 3
         //make two different arrays then compare and merge
