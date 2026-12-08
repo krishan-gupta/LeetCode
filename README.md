@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0075-sort-colors](https://github.com/krishan-gupta/LeetCode/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/krishan-gupta/LeetCode/tree/master/0088-merge-sorted-array) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishan-gupta/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/krishan-gupta/LeetCode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/krishan-gupta/LeetCode/tree/master/0877-stone-game) |
 | [0912-sort-an-array](https://github.com/krishan-gupta/LeetCode/tree/master/0912-sort-an-array) |
@@ -22,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/krishan-gupta/LeetCode/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/krishan-gupta/LeetCode/tree/master/0704-binary-search) |
 ## Divide and Conquer
 |  |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview!
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/krishan-gupta/LeetCode/tree/master/1480-running-sum-of-1d-array) |
 ## Number Theory
 |  |
@@ -129,4 +132,8 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/krishan-gupta/LeetCode/tree/master/0075-sort-colors) |
+## Sliding Window
+|  |
+| ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 <!---LeetCode Topics End-->
