@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
 | [0704-binary-search](https://github.com/krishan-gupta/LeetCode/tree/master/0704-binary-search) |
 | [0877-stone-game](https://github.com/krishan-gupta/LeetCode/tree/master/0877-stone-game) |
+| [0904-fruit-into-baskets](https://github.com/krishan-gupta/LeetCode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/krishan-gupta/LeetCode/tree/master/0912-sort-an-array) |
 | [0977-squares-of-a-sorted-array](https://github.com/krishan-gupta/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1480-running-sum-of-1d-array](https://github.com/krishan-gupta/LeetCode/tree/master/1480-running-sum-of-1d-array) |
@@ -84,6 +85,7 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0001-two-sum) |
+| [0904-fruit-into-baskets](https://github.com/krishan-gupta/LeetCode/tree/master/0904-fruit-into-baskets) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -136,4 +138,5 @@ A collection of LeetCode questions to ace the coding interview!
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/krishan-gupta/LeetCode/tree/master/0209-minimum-size-subarray-sum) |
+| [0904-fruit-into-baskets](https://github.com/krishan-gupta/LeetCode/tree/master/0904-fruit-into-baskets) |
 <!---LeetCode Topics End-->
