@@ -1,24 +1,29 @@
 class Solution {
     public int totalFruit(int[] fruits) {
-        Map<Integer, Integer> basket = new HashMap<>();
-        int left = 0;
-        int maxFruits = 0;
+        int low = 0 ; 
+        int res = -1 ;
+        Map<Integer , Integer> freq = new HashMap<>();
+        int n = fruits.length;
 
-        for (int right = 0; right < fruits.length; right++) {
-            basket.put(fruits[right], basket.getOrDefault(fruits[right], 0) + 1);
+        for(int high = 0 ; high < n ; high++){
+            int num = fruits[high];
+            freq.put(num , freq.getOrDefault(num , 0)+1);
+        
+            while(freq.size()>2){
+                int leftnum = fruits[low];
+                freq.put(leftnum , freq.get(leftnum)-1);
 
-            while (basket.size() > 2) {
-                int leftFruit = fruits[left];
-                basket.put(leftFruit, basket.get(leftFruit) - 1);
-                if (basket.get(leftFruit) == 0) {
-                    basket.remove(leftFruit);
+                if(freq.get(leftnum)==0){
+                    freq.remove(leftnum);
                 }
-                left++;
+
+                low++;
             }
 
-            maxFruits = Math.max(maxFruits, right - left + 1);
-        }
+            int len = high-low+1;
+            res = Math.max(res , len);
 
-        return maxFruits;
+        }
+        return res;
     }
 }
