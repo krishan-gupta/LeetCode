@@ -1,7 +1,6 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-        int low = 0 ;
-        int res = 0 ;
+        int low = 0 , res = 0 ;
         Map<Character , Integer> freq = new HashMap<>();
         int n = s.length();
 
