@@ -1,27 +1,23 @@
 class Solution {
     public int characterReplacement(String s, int k) {
-        int n = s.length();
-        int[] freq = new int[256];
+        char[] arr = s.toCharArray();
+        int[] freq = new int[26];
         int low = 0;
         int maxcnt = 0;
-        int res = 0;
 
-        for (int high = 0; high < n; high++) {
-            freq[s.charAt(high)]++;
-            maxcnt = Math.max(maxcnt, freq[s.charAt(high)]);
-
-            int len = high - low + 1;
-            int diff = len - maxcnt;
-
-            if (diff > k) {
-                freq[s.charAt(low)]--;
-                low++;
+        for (int high = 0; high < arr.length; high++) {
+            int idx = arr[high] - 'A';
+            freq[idx]++;
+            if (freq[idx] > maxcnt) {
+                maxcnt = freq[idx];
             }
 
-            len = high - low + 1;
-            res = Math.max(res, len);
+            if ((high - low + 1) - maxcnt > k) {
+                freq[arr[low] - 'A']--;
+                low++;
+            }
         }
 
-        return res;
+        return arr.length - low;
     }
 }
